@@ -84,6 +84,28 @@ img { max-width: 100%; height: auto; display: block; }
 .faces img { width: 92px; border: 4px solid #f4ecd8; border-radius: 10px; margin-left: -22px; }
 .faces img:nth-child(1) { margin: 0; rotate: -7deg; } .faces img:nth-child(3) { rotate: 7deg; }
 
+/* Holiday wish list */
+.wish { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 28px 48px; align-items: center; }
+.wish h2 + p { margin-top: 12px; color: var(--muted); }
+.gift { display: inline-block; width: 104px; border: 4px solid #f4ecd8; border-radius: 10px; margin: 26px 0 0 8px; rotate: -7deg; }
+.gift + .gift { margin-left: -14px; rotate: 8deg; }
+.wish form { display: grid; gap: 16px; }
+.wish [hidden] { display: none; }
+.wish label { display: grid; gap: 6px; font-weight: 800; }
+.wish label span { display: flex; justify-content: space-between; }
+.wish em { font-style: normal; font-weight: 700; font-size: 15px; color: var(--muted); }
+.wish input, .wish textarea { width: 100%; font: 700 17px/1.4 Nunito, system-ui, sans-serif; color: var(--text); background: #142a52; border: 2px solid var(--rim); border-radius: 8px; padding: 11px 14px; }
+.wish textarea { resize: vertical; min-height: 130px; }
+.wish ::placeholder { color: #a9bce0; opacity: 1; }
+.wish button { border: 0; cursor: pointer; justify-self: start; }
+.wish button:disabled { filter: grayscale(.6); cursor: default; }
+.wish .small { margin: 0; }
+#wish-say:empty { display: none; }
+#wish-say { color: var(--gold); font-weight: 800; }
+#wish-done { outline: none; }
+#wish-done h3 { font-size: 34px; color: var(--gold); margin-bottom: 8px; }
+.trap { position: absolute; left: -9999px; }
+
 /* Support */
 .help { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 36px 56px; align-items: start; }
 .help .ask p { margin-block: 14px 24px; }
@@ -154,7 +176,7 @@ footer p { margin-right: auto; }
 
 @media (max-width: 860px) {
   .facts { grid-template-columns: minmax(0, 1fr); }
-  .help, .updates { grid-template-columns: minmax(0, 1fr); }
+  .help, .updates, .wish { grid-template-columns: minmax(0, 1fr); }
   .versions { position: static; display: flex; }
 }
 @media (max-width: 700px) {

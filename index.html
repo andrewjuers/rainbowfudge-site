@@ -46,6 +46,25 @@
 <div class="faces"><img src="img/B5.jpg" alt="" width="256" height="352"><img src="img/G4.jpg" alt="" width="256" height="352"><img src="img/O4.jpg" alt="" width="256" height="352"></div>
 </div></div></section>
 
+<section class="band wishes" id="wish"><div class="wrap"><div class="panel wish">
+<div><h2>Holiday wish list for 1.4</h2>
+<p>What would you love to see next in Rainbow Fudge? A new card, a location, a look, anything. We read every wish.</p>
+<img class="gift" src="img/G4.jpg" alt="" width="256" height="352"><img class="gift" src="img/I5.jpg" alt="" width="256" height="352"></div>
+<div>
+<form id="wish-form" action="https://rainbow-fudge-13.fly.dev/wish" method="post" hidden>
+<label>Email<input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"></label>
+<label><span>Name or username <em>optional</em></span><input type="text" name="name" maxlength="40" autocomplete="nickname"></label>
+<label><span>Your wish <em id="wish-left"></em></span><textarea name="wish" required maxlength="1000" rows="5" placeholder="I wish 1.4 had…"></textarea></label>
+<div class="trap" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn" type="submit">Send my wish</button>
+<p id="wish-say" role="status"></p>
+<p class="small">We only use your email to answer your wish. Under 13? Ask a parent to send it. <a href="privacy.html#wishes">Privacy</a></p>
+</form>
+<div id="wish-done" tabindex="-1" hidden><h3>Wish sent!</h3><p>Thank you, and happy holidays from Rainbow Fudge.</p></div>
+<noscript><p>Email your wish to <a href="mailto:support@rainbowfudge.org?subject=1.4%20wish">support@rainbowfudge.org</a>.</p></noscript>
+</div>
+</div></div></section>
+
 <section class="band well" id="support"><div class="wrap help">
 <div class="ask"><h2>Support</h2>
 <p>Something broken, a question, or an idea? Email <a href="mailto:support@rainbowfudge.org">support@rainbowfudge.org</a>. Tell us your phone model and, if you can, add a screenshot. We usually answer within a few days.</p>
@@ -67,5 +86,6 @@ email us and we'll do it for you.</p></details>
 </div></div></section>
 </main>
 <footer><div class="wrap"><p>Rainbow Fudge</p><a href="updates.html">Updates</a><a href="index.html#support">Support</a><a href="privacy.html">Privacy Policy</a><a href="credits.html">Credits</a><a href="mailto:support@rainbowfudge.org">support@rainbowfudge.org</a></div></footer>
+<script src="wish.js" defer></script>
 </body>
 </html>
